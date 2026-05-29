@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+  <title>your people are waiting inside!!</title>
+
+  <link rel="stylesheet"
+    href="style.css">
+
+</head>
+
+<body>
+
+  <!-- MUSIC -->
+
+<audio id="bgMusic">
+  <source
+    src="./assets/music.mp3"
+    type="audio/mp3">
+</audio>
+
+<audio id="catchSound">
+  <source
+    src="./assets/catch.mp3"
+    type="audio/mp3">
+</audio>
+
+<audio id="bombSound">
+  <source
+    src="./assets/bomb.mp3"
+    type="audio/mp3">
+</audio>
+
+<audio id="winSound">
+  <source
+    src="./assets/win.mp3"
+    type="audio/mp3">
+</audio>
+
+  <!-- START SCREEN -->
+
+  <div id="startScreen">
+
+  <img
+   src="./assets/keraybebi.png"
+   class="welcomePhoto">
+
+    <h1 class="title">
+      your people are waiting inside!!
+    </h1>
+
+    <p class="subtitle">
+      catch fruits for the birthday girl 💗
+    </p>
+
+    <button id="startBtn">
+      START GAME 🎀
+    </button>
+
+  </div>
+
+  <!-- GAME -->
+
+  <div id="gameContainer"
+    class="hidden">
+
+    <h1 class="title">
+      Pink Picnic 🍓
+    </h1>
+
+    <div class="score-box">
+
+      Score:
+      <span id="score">0</span>/14
+
+    </div>
+
+    <div id="gameArea">
+
+      <div id="basket">
+        🧺
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- POPUP -->
+
+  <div id="popup"
+    class="hidden">
+
+    <h1 id="popupTitle"></h1>
+
+    <p id="popupText"></p>
+
+    <button id="retryBtn">
+      Retry 🎀
+    </button>
+
+    <button id="nextBtn"
+      class="hidden">
+
+      Open Birthday Website ✨
+
+    </button>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>

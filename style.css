@@ -1,0 +1,466 @@
+* {
+
+  margin: 0;
+  padding: 0;
+
+  box-sizing: border-box;
+}
+
+body {
+
+  overflow: hidden;
+
+  background: #e99eb1;
+
+  font-family: Arial;
+
+  height: 100vh;
+}
+
+/* TITLE */
+
+.title {
+
+  text-align: center;
+
+  color: white;
+
+  margin-top: 20px;
+
+  font-size: 50px;
+}
+
+.subtitle {
+
+  text-align: center;
+
+  color: white;
+
+  margin-top: 10px;
+}
+
+.score-box {
+
+  text-align: center;
+
+  color: white;
+
+  margin-top: 15px;
+
+  font-size: 22px;
+}
+
+/* GAME AREA */
+
+#gameArea {
+
+  position: relative;
+
+  width: 100%;
+
+  height: 75vh;
+
+  overflow: hidden;
+}
+
+/* BASKET */
+
+#basket {
+
+  position: absolute;
+
+  bottom: 20px;
+
+  left: 50%;
+
+  transform: translateX(-50%);
+
+  font-size: 70px;
+}
+
+/* FRUITS */
+
+.fruit {
+
+  position: absolute;
+
+  top: -50px;
+
+  font-size: 50px;
+}
+
+/* POPUP */
+
+#popup {
+
+  position: fixed;
+
+  top: 50%;
+  left: 50%;
+
+  transform:
+    translate(-50%, -50%);
+
+  background: white;
+
+  padding: 30px;
+
+  border-radius: 20px;
+
+  text-align: center;
+
+  z-index: 999;
+}
+
+.hidden {
+
+  display: none;
+}
+
+button {
+
+  margin-top: 15px;
+
+  padding: 12px 20px;
+
+  border: none;
+
+  border-radius: 20px;
+
+  background: pink;
+
+  cursor: pointer;
+}
+
+#startScreen {
+
+  position: fixed;
+
+  width: 100%;
+  height: 100vh;
+
+  background: #e998b1;
+
+  display: flex;
+
+  flex-direction: column;
+
+  justify-content: center;
+
+  align-items: center;
+
+  z-index: 999;
+}
+
+#startBtn {
+
+  margin-top: 20px;
+
+  padding: 15px 30px;
+
+  border: none;
+
+  border-radius: 30px;
+
+  background: white;
+
+  color: #ff6fa5;
+
+  font-size: 18px;
+
+  cursor: pointer;
+}
+
+.hidden {
+
+  display: none;
+}
+
+#gameContainer {
+
+  width: 100%;
+
+  height: 100vh;
+}
+#gameContainer {
+
+  display: none;
+}
+
+.welcomePhoto {
+
+  width: 180px;
+
+  height: 180px;
+
+  object-fit: cover;
+
+  border-radius: 50%;
+
+  margin-bottom: 20px;
+
+}
+
+/* BIRTHDAY PAGE */
+
+.birthdayPage {
+
+  background:
+    linear-gradient(
+      to bottom,
+      #d496a0,
+      #eeb8c8
+    );
+
+  min-height: 100vh;
+
+  padding: 30px;
+
+  font-family: Arial;
+}
+
+/* HERO */
+
+.heroSection {
+
+  text-align: center;
+}
+
+.groupPhoto {
+
+  width: 320px;
+
+  max-width: 90vw;
+
+  border-radius: 30px;
+
+  object-fit: cover;
+
+  box-shadow:
+    0 0 30px rgba(255,255,255,0.4);
+}
+
+.heroSection h1 {
+
+  color: white;
+
+  margin-top: 25px;
+
+  font-size: 55px;
+}
+
+.heroSection p {
+
+  color: white;
+
+  margin-top: 10px;
+
+  font-size: 18px;
+}
+
+/* MESSAGE SECTION */
+
+.messageSection {
+
+  margin-top: 60px;
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 25px;
+}
+
+.messageCard {
+
+  background:
+    rgba(255,255,255,0.35);
+
+  backdrop-filter: blur(10px);
+
+  border-radius: 25px;
+
+  padding: 35px;
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 25px;
+
+  min-height: 140px;
+}
+
+.friendPhoto {
+
+  width: 120px;
+
+  height: 120px;
+
+  border-radius: 50%;
+
+  object-fit: cover;
+}
+
+.messageText h3 {
+
+  color: #a34b6c;
+
+  margin-bottom: 8px;
+}
+
+.messageText p {
+
+  color: #7a3f52;
+}
+
+/* GALLERY */
+
+.gallerySection {
+
+  margin-top: 70px;
+
+  text-align: center;
+}
+
+.gallerySection h2 {
+
+  color: white;
+
+  margin-bottom: 30px;
+
+  font-size: 35px;
+}
+
+.gallery {
+
+  display: flex;
+
+  justify-content: center;
+
+  gap: 20px;
+
+  flex-wrap: wrap;
+}
+
+.moodPhoto {
+
+  width: 250px;
+
+  border-radius: 25px;
+
+  padding: 10px;
+
+  background: white;
+
+  box-shadow:
+    0 0 25px rgba(255,255,255,0.5);
+
+  transform: rotate(-2deg);
+}
+
+.moodPhoto:nth-child(2) {
+
+  transform: rotate(3deg);
+}
+
+.moodPhoto:nth-child(3) {
+
+  transform: rotate(-4deg);
+}
+
+.groupGallery {
+
+  display: flex;
+
+  justify-content: center;
+
+  gap: 25px;
+
+  flex-wrap: wrap;
+
+  margin-top: 30px;
+}
+
+.groupBox {
+
+  text-align: center;
+}
+
+.groupCaption {
+
+  margin-top: 10px;
+
+  color: white;
+
+  font-size: 15px;
+
+  opacity: 0.8;
+}
+
+body {
+
+  min-height: 200vh;
+}
+
+html,
+body {
+
+  overflow-y: auto !important;
+
+  overflow-x: hidden;
+
+  height: auto;
+}
+
+.topDecor {
+
+  text-align: center;
+
+  font-size: 35px;
+
+  color: white;
+
+  margin-top: 10px;
+
+  margin-bottom: 25px;
+
+  animation:
+    floatDecor 2s ease-in-out infinite;
+}
+
+@keyframes floatDecor {
+
+  0% {
+
+    transform:
+      translateY(0px);
+  }
+
+  50% {
+
+    transform:
+      translateY(-6px);
+  }
+
+  100% {
+
+    transform:
+      translateY(0px);
+  }
+}
+
+.creatorName {
+
+  color: white;
+
+  margin-top: -10px;
+
+  margin-bottom: 30px;
+
+  opacity: 0.8;
+
+  font-size: 16px;
+
+  letter-spacing: 2px;
+}
